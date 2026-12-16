@@ -42,3 +42,8 @@ More free Finnish developer tools (security headers, SSL and email-auth checkers
 Validation checks format and check digits only; it does not confirm that a business, account or person exists.
 
 MIT License
+
+## Hosted API
+
+The same checks are available as a free JSON API (no key for single lookups): https://api.marginnotes.me
+Pro key (9 EUR, one-time) adds bulk validation and a 10x rate limit: https://saarinen7.gumroad.com/l/mghikt
