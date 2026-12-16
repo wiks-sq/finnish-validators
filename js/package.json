@@ -3,10 +3,31 @@
   "version": "0.1.0",
   "description": "Validators for Finnish Y-tunnus, viitenumero, IBAN, hetu, plus public holidays and business days. Zero dependencies.",
   "main": "index.js",
-  "files": ["index.js", "README.md", "LICENSE"],
-  "scripts": { "test": "node test.js" },
-  "keywords": ["finland", "finnish", "y-tunnus", "viitenumero", "iban", "validator", "holidays", "hetu"],
-  "homepage": "https://laskurit.marginnotes.me",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "finland",
+    "finnish",
+    "y-tunnus",
+    "viitenumero",
+    "iban",
+    "validator",
+    "holidays",
+    "hetu"
+  ],
+  "homepage": "https://github.com/wiks-sq/finnish-validators#readme",
   "license": "MIT",
-  "author": "Jesse Saarinen"
+  "author": "Jesse Saarinen",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wiks-sq/finnish-validators.git",
+    "directory": "js"
+  },
+  "bugs": "https://github.com/wiks-sq/finnish-validators/issues"
 }

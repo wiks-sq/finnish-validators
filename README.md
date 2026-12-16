@@ -10,7 +10,7 @@ Small, dependency-free validators and helpers for Finnish data — available for
 
 ## JavaScript
 ```
-npm install github:wiks-sq/finnish-validators#main   # run from repo; package in js/
+npm install github:wiks-sq/finnish-validators
 # or just copy js/index.js (single file, no dependencies)
 ```
 ```js
