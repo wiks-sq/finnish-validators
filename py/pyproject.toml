@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finnish-validators"
+version = "0.1.0"
+description = "Validators for Finnish Y-tunnus, viitenumero, IBAN, hetu, plus public holidays and business days."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jesse Saarinen" }]
+requires-python = ">=3.8"
+keywords = ["finland", "y-tunnus", "viitenumero", "iban", "validator", "holidays"]
+
+[project.urls]
+Homepage = "https://laskurit.marginnotes.me"
+
+[tool.setuptools]
+packages = ["finnish_validators"]

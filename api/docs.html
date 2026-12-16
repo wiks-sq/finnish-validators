@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Finnish Validators API – Y-tunnus, IBAN, viitenumero, holidays</title>
+<meta name="description" content="Free JSON API: validate Finnish Y-tunnus, IBAN, viitenumero, hetu; Finnish public holidays and business-day calculations. No key needed.">
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;color:#1a1a2e}
+h1{font-size:1.8rem}code,pre{background:#f1f3f8;border-radius:6px}code{padding:.1em .35em}pre{padding:.8rem;overflow:auto}
+a{color:#1f4fd8}h2{margin-top:2rem}</style></head><body>
+<h1>Free Finnish Validators API</h1>
+<p>Simple JSON endpoints for Finnish data checks. No API key, CORS enabled, 60 requests/minute per IP. Open source core: <code>finnish-validators</code> (MIT).</p>
+<h2>Endpoints</h2>
+<pre>GET /ytunnus?v=0112038-9
+GET /iban?v=FI2112345600000785
+GET /viitenumero?v=1234561
+GET /viitenumero-generate?base=1234
+GET /hetu?v=131052-308T
+GET /holidays/2026
+GET /business-days?date=2026-12-24&amp;add=3
+GET /business-days?date=2026-01-01&amp;end=2026-12-31</pre>
+<h2>Examples</h2>
+<pre>$ curl "https://api.marginnotes.me/ytunnus?v=0112038-9"
+{"input":"0112038-9","valid":true}
+
+$ curl https://api.marginnotes.me/holidays/2026
+{"year":2026,"holidays":[{"date":"2026-01-01","name":"New Year's Day",...}]}
+
+$ curl "https://api.marginnotes.me/business-days?date=2026-12-24&amp;add=3"</pre>
+<p>Errors return HTTP 400 with <code>{"error":...}</code>; over the limit returns 429. Validation is format and checksum only: it doesn't confirm a company or account exists. The hetu endpoint processes personal identity codes only for checksum checking and nothing is stored.</p>
+<h2>More</h2>
+<ul><li><a href="https://laskurit.marginnotes.me">Finnish calculators (laskurit)</a></li>
+<li><a href="https://gigs.marginnotes.me">Freelance services</a></li></ul>
+</body></html>
