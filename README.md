@@ -47,3 +47,7 @@ MIT License
 
 The same checks are available as a free JSON API (no key for single lookups): https://api.marginnotes.me
 Pro key (9 EUR, one-time) adds bulk validation and a 10x rate limit: https://saarinen7.gumroad.com/l/mghikt
+
+---
+
+Free and open source. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/wikssq) ☕
